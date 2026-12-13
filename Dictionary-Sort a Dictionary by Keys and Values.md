@@ -43,7 +43,8 @@ print("Sorted by Values:", sorted_by_values)
 <img width="683" height="227" alt="image" src="https://github.com/user-attachments/assets/e8d5b96c-5205-40c2-9e0a-a83c8e0a637a" />
 
 ## Result
-```Successfully wrote a Python program that sorts a dictionary's:
+```
+Successfully wrote a Python program that sorts a dictionary's:
 
 *Keys in alphabetical order
 *Values in alphabetical order
